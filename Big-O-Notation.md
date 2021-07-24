@@ -1,4 +1,3 @@
-# Big O Notation
 ## Counting operations
 The number of operations grows roughly proportionally with n
 ``` javascript
