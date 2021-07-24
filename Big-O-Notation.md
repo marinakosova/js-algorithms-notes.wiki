@@ -1,4 +1,4 @@
-
+![Big O chart](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/big-o-chart.jpeg)
 ## Counting operations
 ``` javascript
 function addUpTo(n) {
