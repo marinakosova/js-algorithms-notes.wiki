@@ -43,7 +43,7 @@ We care about what happens inside algorithm itself (not including inputs) - auxi
 function double(arr) {
     let newArr = [] 
     for(let i = 0; i < arr.length; i++) {
-        newArr.push(2 * arr[i]) // storing as much as n no matter what, it means n numbers get O(n) space
+        newArr.push(2 * arr[i]) //storing as much as n no matter what, it means n numbers get O(n) space
     }
     return newArr;
 }
