@@ -17,6 +17,7 @@ The number of operations grows roughly proportionally with *n*
         return n * (n + 1) / 2; // 3 simple operations (*, +, /)
     }
 ```
+## Time Complexity
 ### Time Complexity in JS
 1. Arithmetic operations are constant
 2. Variable assignment is constant
