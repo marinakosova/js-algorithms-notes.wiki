@@ -52,7 +52,7 @@ for(i = 0; i < second.length; i++) {
     }
 }
 return true
-}
+} // O(n)
 ```
 * Multiple Pointers: used to create pointers or values that correspond to an index or position and move towards the beginning, end or middle based on a certain condition.
 * Sliding Window
