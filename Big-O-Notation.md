@@ -18,6 +18,7 @@ The number of operations grows roughly proportionally with *n*
     }
 ```
 ## Big O Shorthands
+### Time Complexity in JS
 1. Arithmetic operations are constant
 2. Variable assignment is constant
 3. Accessing elements in an array (by index) or object (by key) is constant
