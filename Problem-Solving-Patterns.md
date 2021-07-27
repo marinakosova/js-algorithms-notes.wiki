@@ -55,7 +55,48 @@ return true
 } // O(n)
 ```
 * Multiple Pointers: used to create pointers or values that correspond to an index or position and move towards the beginning, end or middle based on a certain condition.
-* Sliding Window
+
+Example #1:
+``` javascript
+// find the first pair where the sum is 0 (for sorted arrays)
+function sumZero(arr) {
+    let left = 0
+    let right = arr.length - 1
+
+    while(left < right) {
+        let sum = arr[left] + arr[right]
+
+        if(sum === 0) {
+            return [arr[left], arr[right]]
+        } else if(sum > 0) {
+            right--
+        } else {
+            left++
+        }
+    }
+} // O(n)
+```
+
+Example #2:
+``` javascript
+// count the unique values in the array (in sorted arrays)
+function countUniqueValues(arr) {
+    let i = 0
+
+    for(let j = 1; j < arr.length; j++) {
+        
+        if(arr[i] !== arr[j]) {
+            i++
+            arr[i] = arr[j]
+        }
+    }
+    return i + 1
+} // O(n)
+```
+* Sliding Window: involves creating a window which can either be an array or number from one position to another.
+Depending on a certain condition, the window either increases or closes (and a new window is created).
+Very useful for keeping track of a subset of data in an array/string etc.
+
 * Divide and Conquer
 * Dynamic Programming
 * Greedy Algorithms
