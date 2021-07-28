@@ -39,7 +39,33 @@ function bubbleSort(arr) {
         }
         if (noSwap) break;
     }
-
     return arr;
 } // O(n2)
 ```
+
+# Selection Sort
+### Similar to bubble sort, but instead of first placing large values into sorted position, it places small values into sorted position.
+
+``` javascript
+function selectionSort(arr) {
+
+    for (let i = 0; i < arr.length; i++) {
+        let minValue = i;
+
+        for (let j = i + 1; j < arr.length; j++) {
+
+            if (arr[j] < arr[minValue]) {
+                minValue = j;
+            }
+        }
+        if (i !== minValue) {
+
+            let temp = arr[i];
+            arr[i] = arr[minValue];
+            arr[minValue] = temp;
+        }
+    }
+    return arr;
+} // O(n2)
+```
+
