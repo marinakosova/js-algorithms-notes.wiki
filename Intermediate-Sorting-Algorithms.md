@@ -86,3 +86,40 @@ function quickSort(arr, left = 0, right = arr.length - 1) {
 
 // O(n log n)
 ```
+
+# Radix Sort
+* Algorithm that works on list of numbers
+* Works without making any comparisons between elements
+* It exploits the fact that info about the size of a number is encoded in the number of digits
+* More digits means a bigger number!
+
+``` javascript
+// helper functions
+function getDigit(num, i) {
+    return Math.floor(Math.abs(num) / Math.pow(10, i)) % 10;
+}
+
+function digitCount(num) {
+    if (num === 0) return 1;
+    return Math.floor(Math.log10(Math.abs(num))) + 1;
+}
+
+function mostDigits(nums) {
+    let maxDigits = 0;
+
+    for (let i = 0; nums.length; i++) {
+        maxDigits = Math.max(maxDigits, digitCount(nums[i]));
+    }
+    return maxDigits;
+}
+//mostDigits([23, 567, 89, 1039394, 20]); // 7
+
+function radixSort(nums) {
+    let maxDigitCount = mostDigits(nums);
+
+    for (let k = 0; k < maxDigitCount; k++) {
+
+    }
+}
+
+```
