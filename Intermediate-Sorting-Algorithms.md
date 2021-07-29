@@ -127,6 +127,6 @@ function radixSort(nums) {
     return nums;
 }
 
-// O(nk)
+// O(nk) or maybe O(n log n)
 
 ```
