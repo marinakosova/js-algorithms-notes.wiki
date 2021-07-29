@@ -107,19 +107,26 @@ function digitCount(num) {
 function mostDigits(nums) {
     let maxDigits = 0;
 
-    for (let i = 0; nums.length; i++) {
+    for (let i = 0; i < nums.length; i++) {
         maxDigits = Math.max(maxDigits, digitCount(nums[i]));
     }
     return maxDigits;
 }
-//mostDigits([23, 567, 89, 1039394, 20]); // 7
 
 function radixSort(nums) {
     let maxDigitCount = mostDigits(nums);
 
     for (let k = 0; k < maxDigitCount; k++) {
-
+        let digitBucket = Array.from({ length: 10 }, () => []);
+        for (let i = 0; i < nums.length; i++) {
+            let digit = getDigit(nums[i], k);
+            digitBucket[digit].push(nums[i]);
+        }
+        nums = [].concat(...digitBucket);
     }
+    return nums;
 }
+
+// O(nk)
 
 ```
