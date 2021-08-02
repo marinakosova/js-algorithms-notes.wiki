@@ -6,7 +6,7 @@
 
 ![Singly linked list](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/singly-linked-list.png)
 
-[Linked List Data Structure | JavaScript](https://www.youtube.com/watch?v=ZBdE8DElQQU&list=RDCMUC29ju8bIPH5as8OGnQzwJyA&start_radio=1&rv=ZBdE8DElQQU&t=3)
+Watch here: [Linked List Data Structure | JavaScript](https://www.youtube.com/watch?v=ZBdE8DElQQU&list=RDCMUC29ju8bIPH5as8OGnQzwJyA&start_radio=1&rv=ZBdE8DElQQU&t=3)
 
 ``` javascript
 class Node {
