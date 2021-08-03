@@ -3,6 +3,9 @@ Almost identical to Singly Linked Lists, except every node has another pointer, 
 
 ![Doubly linked list](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/doubly-list.png)
 
+### Big O of Doubly Linked List
+
+
 ``` javascript
 class Node {
     constructor(val) {
