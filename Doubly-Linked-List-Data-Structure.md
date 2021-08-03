@@ -1,5 +1,7 @@
 # What is Doubly Linked List?
-### Almost identical to Singly Linked Lists, except every node has another pointer, to the previous node!
+* Almost identical to Singly Linked Lists, except every node has another pointer, to the previous node!
+* Better than Singly Linked List for finding nodes and can be done in half the time!
+* However, they do take up more memory considering the extra pointer
 
 ![Doubly linked list](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/doubly-list.png)
 
