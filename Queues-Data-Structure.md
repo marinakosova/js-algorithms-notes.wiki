@@ -1,5 +1,7 @@
 # What is a Queue?
 * A FIFO data structure: first in first out!
+* Queues are foundational for more complex data structures
+* Insertion and Removal can be done in *O(1)*
 
 ![Queue data structure](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/queue.png)
 
