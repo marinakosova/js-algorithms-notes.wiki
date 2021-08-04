@@ -7,3 +7,10 @@
 * Managing function invocations (recursion)
 * Undo / Redo
 * Routing (the history object) is treated like a stack!
+
+# Array implementation
+Use build in array methods like push() and pop().
+
+# Linked List implementation
+
+``` javascript
