@@ -1,1 +1,4 @@
-# ?
+# What is a Stack?
+* A LIFO data structure: the last element added to the stack will be the first element removed from the stack
+
+![Stack data structure](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/stack.png)
