@@ -64,3 +64,9 @@ let stack = new Stack();
 stack.push(23);
 stack.pop(23);
 ```
+
+# Big O of Stack
+### Insertion - O(1)
+### Removal - O(1)
+### Searching - O(N)
+### Access - O(N)
