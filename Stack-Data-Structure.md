@@ -3,6 +3,8 @@
 
 ![Stack data structure](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/stack.png)
 
+Watch this: [ the basic concepts and functions of a stack data structure](https://www.youtube.com/watch?v=FNZ5o9S9prU)
+
 # Where Stacks are used?
 * Managing function invocations (recursion)
 * Undo / Redo
