@@ -3,6 +3,8 @@
 
 ![Queue data structure](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/queue.png)
 
+Watch this: [Queue data structure](https://www.youtube.com/watch?v=wjI1WNcIntg)
+
 # How do we use them in programming?
 * Background task
 * Uploading resources
