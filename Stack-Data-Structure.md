@@ -1,5 +1,6 @@
 # What is a Stack?
 * A LIFO data structure: the last element added to the stack will be the first element removed from the stack
+* They are not a built in data structure in JavaScript, but are relatively simple to implement
 
 ![Stack data structure](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/stack.png)
 
@@ -11,7 +12,7 @@ Watch this: [ the basic concepts and functions of a stack data structure](https:
 * Routing (the history object) is treated like a stack!
 
 # Array implementation
-Use build in array methods like *push()* and *pop()*.
+Use built in array methods like *push()* and *pop()*.
 
 # Linked List implementation
 
