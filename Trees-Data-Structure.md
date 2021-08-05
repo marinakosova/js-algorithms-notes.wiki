@@ -19,3 +19,9 @@
 * Artificial Intelligence
 * Folders in Operating Systems
 * Computer File Systems
+* JSON files
+
+# Kinds of Trees
+* Trees
+* Binary Trees
+* Binary Search Trees
