@@ -4,3 +4,7 @@
 * Every node to the right of a parent node is always greater than the parent
 
 ![Binary Search Tree](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/binary-tree.png)
+
+# Big O of BST
+* Insertion - O(log n)
+* Searching - O(log n)
