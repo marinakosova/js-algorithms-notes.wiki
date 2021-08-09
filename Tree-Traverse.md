@@ -33,7 +33,7 @@ Watch this: [BFS and DFS in a Binary Tree](https://www.youtube.com/watch?v=uWL6F
 ![Depth-first search](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/dfs.png)
 
 ``` javascript
-// Depth-first Search using Binary Search Trees
+// Using Binary Search Trees
  DFSPreOrder() {
         let data = [];
 
@@ -47,7 +47,12 @@ Watch this: [BFS and DFS in a Binary Tree](https://www.youtube.com/watch?v=uWL6F
 
         return data;
     }
+```
 
+![DFS - PostOrder](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/dfs-postorder.pmg.png)
+
+``` javascript
+// Using Binary Search Trees
     DFSPostOrder() {
         let data = [];
 
