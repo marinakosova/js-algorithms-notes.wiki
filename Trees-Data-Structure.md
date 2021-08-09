@@ -1,6 +1,6 @@
 # What is a Tree?
 * A data structure that consists of nodes in a parent / child relationship
-* Lists - linear, Trees - nonlinear
+* Lists - linear, Trees - non-linear
 
 ![Trees](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/tree.png)
 
