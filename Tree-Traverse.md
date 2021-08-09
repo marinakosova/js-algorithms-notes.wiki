@@ -27,3 +27,38 @@ Watch this: [BFS and DFS in a Binary Tree](https://www.youtube.com/watch?v=uWL6F
         return data;
     }
 ```
+
+# Depth-first Search
+
+![Depth-first search](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/dfs.png)
+
+``` javascript
+// Depth-first Search using Binary Search Trees
+ DFSPreOrder() {
+        let data = [];
+
+        function traverse(node) {
+            data.push(node.value);
+
+            if (node.left) traverse(node.left);
+            if (node.right) traverse(node.right);
+        }
+        traverse(this.root);
+
+        return data;
+    }
+
+    DFSPostOrder() {
+        let data = [];
+
+        function traverse(node) {
+            if (node.left) traverse(node.left);
+            if (node.right) traverse(node.right);
+
+            data.push(node.value);
+        }
+        traverse(this.root);
+
+        return data;
+    }
+```
