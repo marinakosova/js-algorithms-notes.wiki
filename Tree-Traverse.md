@@ -71,6 +71,7 @@ Watch this: [BFS and DFS in a Binary Tree](https://www.youtube.com/watch?v=uWL6F
 ![DFS - InOrder](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/dfs-inorder.png)
 
 ``` javascript
+// Using Binary Search Trees
 DFSInOrder() {
         let data = [];
 
