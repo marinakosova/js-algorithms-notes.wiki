@@ -67,3 +67,22 @@ Watch this: [BFS and DFS in a Binary Tree](https://www.youtube.com/watch?v=uWL6F
         return data;
     }
 ```
+
+![DFS - InOrder](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/dfs-inorder.png)
+
+``` javascript
+DFSInOrder() {
+        let data = [];
+
+        function traverse(node) {
+            if (node.left) traverse(node.left);
+
+            data.push(node.value);
+
+            if (node.right) traverse(node.right);
+        }
+        traverse(this.root);
+
+        return data;
+    }
+```
