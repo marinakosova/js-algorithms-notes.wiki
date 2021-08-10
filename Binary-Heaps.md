@@ -9,4 +9,4 @@
 * In a max Binary Heap the parent is greater than the children, but there are no guarantees between sibling nodes
 * A Binary Heap is as compact as possible. All the children of each node are as full as they can be and left children are filled out first
 
-![Max Binary Heap](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/max-binary-heap.png)
+![Max Binary Heap](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/max-binary-heap2.png)
