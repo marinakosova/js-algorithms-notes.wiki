@@ -10,3 +10,7 @@
 * A Binary Heap is as compact as possible. All the children of each node are as full as they can be and left children are filled out first
 
 ![Max Binary Heap](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/max-binary-heap2.png)
+
+# Min Binary Heap
+
+![Min Binary Heap](https://github.com/marinakosova/js-algorithms-notes/blob/master/images/min-binary-heap.png)
