@@ -5,6 +5,11 @@
 * Binary Heaps are used to implement Priority Queues, which are very commonly used data structures
 * They are also used quite a bit, with graph traversal algorithms
 
+# Big O of Binary Heap
+* Insertion - O(log N)
+* Removal - O(log N)
+* Search - O(N)
+
 # Max Binary Heap
 * Each parent has at most two child nodes
 * The value of each parent node is always greater than its child nodes
