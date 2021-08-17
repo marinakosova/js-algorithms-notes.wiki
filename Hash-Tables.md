@@ -4,6 +4,8 @@
 * They are like arrays, but the keys are not ordered.
 * Unlike arrays, hash tables are *fast* for all of the following operations: finding values, adding new values, and removing values!
 
+[Read this article about Hash Table](https://highload.today/chto-takoe-khesh-tablitsy-i-kak-oni-rabotayut/)
+
 # Why should I care?
 * Nearly every programming language has some sort of hash table data structure.
 * Because of their speed, hash tables are very commonly used!
