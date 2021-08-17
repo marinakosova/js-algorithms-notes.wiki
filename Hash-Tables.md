@@ -7,3 +7,8 @@
 # Why should I care?
 * Nearly every programming language has some sort of hash table data structure.
 * Because of their speed, hash tables are very commonly used!
+
+# What makes a good Hash?
+* Fast (i.e. constant time)
+* Doesn't cluster outputs at specific indices, but distributes uniformly
+* Deterministic (same input yields same output)
